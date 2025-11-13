@@ -1,0 +1,117 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glassmorphic Container */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.37);
+  text-align: center;
+  padding: 40px 30px;
+  width: 340px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  color: #f0f0f0;
+}
+
+/* Timer Display */
+.timer {
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 25px;
+  letter-spacing: 2px;
+  color: #fff;
+  text-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+}
+
+/* Buttons */
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: none;
+  padding: 10px 18px;
+  margin: 6px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #fff;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.start { background: #28a745; }
+.start:hover { background: #218838; }
+
+.pause { background: #ffc107; color: #222; }
+.pause:hover { background: #e0a800; }
+
+.reset { background: #dc3545; }
+.reset:hover { background: #c82333; }
+
+.lap { background: #17a2b8; }
+.lap:hover { background: #138496; }
+
+/* Lap Section */
+.laps {
+  margin-top: 20px;
+  list-style: none;
+  max-height: 160px;
+  overflow-y: auto;
+  text-align: left;
+  scrollbar-width: thin;
+}
+
+.laps li {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  display: flex;
+  justify-content: space-between;
+  color: #fff;
+  transition: 0.3s;
+}
+
+.laps li:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Scrollbar */
+.laps::-webkit-scrollbar {
+  width: 6px;
+}
+.laps::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.3);
+  border-radius: 4px;
+}
